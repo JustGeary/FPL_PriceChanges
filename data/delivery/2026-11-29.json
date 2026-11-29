@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "status": "prepared",
+  "status": "complete",
   "messages": [
     {
       "channel": "telegram",
@@ -27,5 +27,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW12 — 29-11-2026 (Risers: 1, Fallers: 6)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Szoboszlai | LIV | £6.7m | £6.8m | +0.1m | 14.5% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Tarkowski | EVE | £6.2m | £6.1m | -0.1m | 14.9% |\n| Lammens | MUN | £4.8m | £4.7m | -0.1m | 6.7% |\n| Enzo | MCI | £6.9m | £6.8m | -0.1m | 3.2% |\n| Aina | NFO | £4.2m | £4.1m | -0.1m | 1.2% |\n| Bijol | LEE | £5.0m | £4.9m | -0.1m | 0.5% |\n| Mason-Clark | COV | £5.3m | £5.2m | -0.1m | 0.1% |\n\n_Total changes: 7 (Risers: 1, Fallers: 6)_\n",
-  "updated_at": "2026-11-29T00:06:21.966060+00:00"
+  "updated_at": "2026-11-29T00:06:23.273208+00:00"
 }
