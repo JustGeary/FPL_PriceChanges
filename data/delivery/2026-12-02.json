@@ -21,9 +21,11 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW13\n📅 02-12-2026 (R:1) #FPL\n\n📈 Risers:\n• Gibbs-White (NFO) £7.9m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 201,
+      "id": "2127917282882212146"
     }
   ],
   "report": "# FPL Price Changes — GW13 — 02-12-2026 (Risers: 1, Fallers: 9)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Gibbs-White | NFO | £7.8m | £7.9m | +0.1m | 11.5% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Cunha | MUN | £7.8m | £7.7m | -0.1m | 5.1% |\n| Mitchell | CRY | £4.4m | £4.3m | -0.1m | 4.0% |\n| Walle Egeli | IPS | £4.4m | £4.3m | -0.1m | 2.2% |\n| Yalcouyé | BHA | £4.4m | £4.3m | -0.1m | 1.9% |\n| Dedić | NEW | £4.4m | £4.3m | -0.1m | 0.9% |\n| Hickey | BRE | £4.5m | £4.4m | -0.1m | 0.1% |\n| Kalimuendo | NFO | £5.4m | £5.3m | -0.1m | 0.0% |\n| Kevin | FUL | £5.2m | £5.1m | -0.1m | 0.0% |\n| Mudryk | TOT | £5.3m | £5.2m | -0.1m | 0.0% |\n\n_Total changes: 10 (Risers: 1, Fallers: 9)_\n",
-  "updated_at": "2026-12-02T00:06:27.924489+00:00"
+  "updated_at": "2026-12-02T00:06:29.821728+00:00"
 }
