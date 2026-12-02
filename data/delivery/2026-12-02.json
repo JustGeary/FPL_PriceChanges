@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "status": "prepared",
+  "messages": [
+    {
+      "channel": "telegram",
+      "text": "<b>FPL Price Changes — GW13 — 02-12-2026 (Risers: 1, Fallers: 9)</b>\n\n📈 <b>Risers</b>\n• <b>Gibbs-White</b> (NFO): +0.1m → £7.9m\n\n📉 <b>Fallers</b>\n• <b>Cunha</b> (MUN): -0.1m → £7.7m\n• <b>Mitchell</b> (CRY): -0.1m → £4.3m\n• <b>Walle Egeli</b> (IPS): -0.1m → £4.3m\n• <b>Yalcouyé</b> (BHA): -0.1m → £4.3m\n• <b>Dedić</b> (NEW): -0.1m → £4.3m\n• <b>Hickey</b> (BRE): -0.1m → £4.4m\n• <b>Kalimuendo</b> (NFO): -0.1m → £5.3m\n• <b>Kevin</b> (FUL): -0.1m → £5.1m\n• <b>Mudryk</b> (TOT): -0.1m → £5.2m",
+      "status": "ready"
+    },
+    {
+      "channel": "x",
+      "group": "fallers",
+      "text": "📉 FPL Fallers #GW13\n📅 02-12-2026 (F:9) #FPL\n\n📉 Fallers:\n• Cunha (MUN) £7.7m\n• Mitchell (CRY) £4.3m\n• Walle Egeli (IPS) £4.3m\n• Yalcouyé (BHA) £4.3m\n• Dedić (NEW) £4.3m\n• Hickey (BRE) £4.4m\n• Kalimuendo (NFO) £5.3m\n• Kevin (FUL) £5.1m\n• Mudryk (TOT) £5.2m",
+      "status": "ready"
+    },
+    {
+      "channel": "x",
+      "group": "risers",
+      "text": "📈 FPL Risers #GW13\n📅 02-12-2026 (R:1) #FPL\n\n📈 Risers:\n• Gibbs-White (NFO) £7.9m",
+      "status": "ready"
+    }
+  ],
+  "report": "# FPL Price Changes — GW13 — 02-12-2026 (Risers: 1, Fallers: 9)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Gibbs-White | NFO | £7.8m | £7.9m | +0.1m | 11.5% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Cunha | MUN | £7.8m | £7.7m | -0.1m | 5.1% |\n| Mitchell | CRY | £4.4m | £4.3m | -0.1m | 4.0% |\n| Walle Egeli | IPS | £4.4m | £4.3m | -0.1m | 2.2% |\n| Yalcouyé | BHA | £4.4m | £4.3m | -0.1m | 1.9% |\n| Dedić | NEW | £4.4m | £4.3m | -0.1m | 0.9% |\n| Hickey | BRE | £4.5m | £4.4m | -0.1m | 0.1% |\n| Kalimuendo | NFO | £5.4m | £5.3m | -0.1m | 0.0% |\n| Kevin | FUL | £5.2m | £5.1m | -0.1m | 0.0% |\n| Mudryk | TOT | £5.3m | £5.2m | -0.1m | 0.0% |\n\n_Total changes: 10 (Risers: 1, Fallers: 9)_\n",
+  "updated_at": "2026-12-02T00:06:18.357629+00:00"
+}
