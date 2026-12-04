@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "status": "prepared",
+  "status": "complete",
   "messages": [
     {
       "channel": "telegram",
@@ -35,5 +35,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW13 — 04-12-2026 (Risers: 2, Fallers: 11)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Muharemović | LEE | £5.2m | £5.3m | +0.1m | 10.6% |\n| Silva | BOU | £5.1m | £5.2m | +0.1m | 5.2% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Calafiori | ARS | £5.8m | £5.7m | -0.1m | 44.1% |\n| Konsa | ARS | £4.9m | £4.8m | -0.1m | 23.5% |\n| Ødegaard | ARS | £6.7m | £6.6m | -0.1m | 15.6% |\n| E.Le Fée | SUN | £5.7m | £5.6m | -0.1m | 2.4% |\n| Mykolenko | EVE | £4.6m | £4.5m | -0.1m | 2.4% |\n| Buendía | AVL | £5.8m | £5.7m | -0.1m | 0.9% |\n| Olusesi | TOT | £4.4m | £4.3m | -0.1m | 0.7% |\n| Crooks | HUL | £4.4m | £4.3m | -0.1m | 0.5% |\n| Ndoye | NFO | £5.5m | £5.4m | -0.1m | 0.4% |\n| King | EVE | £4.5m | £4.4m | -0.1m | 0.0% |\n| Timber | CRY | £5.0m | £4.9m | -0.1m | 0.0% |\n\n_Total changes: 13 (Risers: 2, Fallers: 11)_\n",
-  "updated_at": "2026-12-04T00:06:30.539963+00:00"
+  "updated_at": "2026-12-04T00:06:32.207378+00:00"
 }
