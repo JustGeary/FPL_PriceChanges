@@ -13,7 +13,9 @@
       "channel": "x",
       "group": "fallers",
       "text": "📉 FPL Fallers #GW14\n📅 09-12-2026 (F:1) #FPL\n\n📉 Fallers:\n• Mings (AVL) £4.4m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 201,
+      "id": "2130453967570133487"
     },
     {
       "channel": "x",
@@ -23,5 +25,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW14 — 09-12-2026 (Risers: 1, Fallers: 1)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Lewis-Potter | BRE | £5.5m | £5.6m | +0.1m | 2.4% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Mings | AVL | £4.5m | £4.4m | -0.1m | 0.3% |\n\n_Total changes: 2 (Risers: 1, Fallers: 1)_\n",
-  "updated_at": "2026-12-09T00:06:20.924036+00:00"
+  "updated_at": "2026-12-09T00:06:22.562465+00:00"
 }
