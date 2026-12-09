@@ -21,9 +21,9 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW14\n📅 09-12-2026 (R:1) #FPL\n\n📈 Risers:\n• Lewis-Potter (BRE) £5.6m",
-      "status": "ready"
+      "status": "sending"
     }
   ],
   "report": "# FPL Price Changes — GW14 — 09-12-2026 (Risers: 1, Fallers: 1)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Lewis-Potter | BRE | £5.5m | £5.6m | +0.1m | 2.4% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Mings | AVL | £4.5m | £4.4m | -0.1m | 0.3% |\n\n_Total changes: 2 (Risers: 1, Fallers: 1)_\n",
-  "updated_at": "2026-12-09T00:06:22.562465+00:00"
+  "updated_at": "2026-12-09T00:06:24.549845+00:00"
 }
