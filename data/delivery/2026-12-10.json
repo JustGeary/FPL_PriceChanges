@@ -5,7 +5,9 @@
     {
       "channel": "telegram",
       "text": "<b>FPL Price Changes — GW14 — 10-12-2026 (Risers: 0, Fallers: 4)</b>\n\n📉 <b>Fallers</b>\n• <b>Calafiori</b> (ARS): -0.1m → £5.6m\n• <b>Keane</b> (EVE): -0.1m → £4.6m\n• <b>Alcaraz</b> (EVE): -0.1m → £4.7m\n• <b>Benitez</b> (CRY): -0.1m → £4.4m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 200,
+      "id": "472"
     },
     {
       "channel": "x",
@@ -15,5 +17,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW14 — 10-12-2026 (Risers: 0, Fallers: 4)\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Calafiori | ARS | £5.7m | £5.6m | -0.1m | 41.5% |\n| Keane | EVE | £4.7m | £4.6m | -0.1m | 0.6% |\n| Alcaraz | EVE | £4.8m | £4.7m | -0.1m | 0.1% |\n| Benitez | CRY | £4.5m | £4.4m | -0.1m | 0.1% |\n\n_Total changes: 4 (Risers: 0, Fallers: 4)_\n",
-  "updated_at": "2026-12-10T00:06:19.280597+00:00"
+  "updated_at": "2026-12-10T00:06:21.500052+00:00"
 }
