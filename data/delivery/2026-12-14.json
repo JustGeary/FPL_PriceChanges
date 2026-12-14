@@ -13,7 +13,7 @@
       "channel": "x",
       "group": "fallers",
       "text": "📉 FPL Fallers #GW15\n📅 14-12-2026 (F:7) #FPL\n\n📉 Fallers:\n• Isak (LIV) £9.3m\n• Schade (BRE) £5.8m\n• Ayari (BHA) £5.3m\n• Reed (FUL) £4.2m\n• McAteer (IPS) £4.2m\n• Bobb (FUL) £5.4m\n• Yirenkyi (COV) £4.6m",
-      "status": "ready"
+      "status": "sending"
     },
     {
       "channel": "x",
@@ -23,5 +23,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW15 — 14-12-2026 (Risers: 2, Fallers: 7)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Calvert-Lewin | LEE | £6.3m | £6.4m | +0.1m | 26.4% |\n| Hill | BOU | £5.8m | £5.9m | +0.1m | 10.1% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Isak | LIV | £9.4m | £9.3m | -0.1m | 27.6% |\n| Schade | BRE | £5.9m | £5.8m | -0.1m | 7.6% |\n| Ayari | BHA | £5.4m | £5.3m | -0.1m | 1.8% |\n| Reed | FUL | £4.3m | £4.2m | -0.1m | 0.9% |\n| McAteer | IPS | £4.3m | £4.2m | -0.1m | 0.8% |\n| Bobb | FUL | £5.5m | £5.4m | -0.1m | 0.3% |\n| Yirenkyi | COV | £4.7m | £4.6m | -0.1m | 0.1% |\n\n_Total changes: 9 (Risers: 2, Fallers: 7)_\n",
-  "updated_at": "2026-12-14T00:06:18.651792+00:00"
+  "updated_at": "2026-12-14T00:06:20.210218+00:00"
 }
