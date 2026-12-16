@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "status": "prepared",
+  "status": "complete",
   "messages": [
     {
       "channel": "telegram",
@@ -19,5 +19,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW15 — 16-12-2026 (Risers: 0, Fallers: 2)\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Cairns | LEE | £4.0m | £3.9m | -0.1m | 0.2% |\n| Davies | LIV | £4.0m | £3.9m | -0.1m | 0.1% |\n\n_Total changes: 2 (Risers: 0, Fallers: 2)_\n",
-  "updated_at": "2026-12-16T00:06:21.046098+00:00"
+  "updated_at": "2026-12-16T00:06:22.758689+00:00"
 }
