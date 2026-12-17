@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "status": "prepared",
+  "status": "complete",
   "messages": [
     {
       "channel": "telegram",
@@ -27,5 +27,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW15 — 17-12-2026 (Risers: 1, Fallers: 3)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Ødegaard | ARS | £6.6m | £6.7m | +0.1m | 16.6% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Maitland-Niles | EVE | £4.4m | £4.3m | -0.1m | 0.9% |\n| Fatawu | IPS | £5.4m | £5.3m | -0.1m | 0.1% |\n| Philogene | IPS | £5.4m | £5.3m | -0.1m | 0.1% |\n\n_Total changes: 4 (Risers: 1, Fallers: 3)_\n",
-  "updated_at": "2026-12-17T00:06:23.213447+00:00"
+  "updated_at": "2026-12-17T00:06:24.620601+00:00"
 }
