@@ -13,9 +13,9 @@
       "channel": "x",
       "group": "fallers",
       "text": "📉 FPL Fallers #GW15\n📅 18-12-2026 (F:2) #FPL\n\n📉 Fallers:\n• Davis (IPS) £3.9m\n• Sarr (CRY) £6.1m",
-      "status": "ready"
+      "status": "sending"
     }
   ],
   "report": "# FPL Price Changes — GW15 — 18-12-2026 (Risers: 0, Fallers: 2)\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Davis | IPS | £4.0m | £3.9m | -0.1m | 5.3% |\n| Sarr | CRY | £6.2m | £6.1m | -0.1m | 0.5% |\n\n_Total changes: 2 (Risers: 0, Fallers: 2)_\n",
-  "updated_at": "2026-12-18T00:06:22.165678+00:00"
+  "updated_at": "2026-12-18T00:06:23.532903+00:00"
 }
