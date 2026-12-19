@@ -21,9 +21,9 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW15\n📅 19-12-2026 (R:4) #FPL\n\n📈 Risers:\n• Groß (BHA) £6.4m\n• Evanilson (BOU) £6.8m\n• Vuskovic (BHA) £5.6m\n• Thiago (BRE) £7.8m",
-      "status": "ready"
+      "status": "sending"
     }
   ],
   "report": "# FPL Price Changes — GW15 — 19-12-2026 (Risers: 4, Fallers: 7)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Groß | BHA | £6.3m | £6.4m | +0.1m | 49.4% |\n| Evanilson | BOU | £6.7m | £6.8m | +0.1m | 32.8% |\n| Vuskovic | BHA | £5.5m | £5.6m | +0.1m | 14.4% |\n| Thiago | BRE | £7.7m | £7.8m | +0.1m | 7.7% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Van Hecke | TOT | £5.3m | £5.2m | -0.1m | 21.0% |\n| Virgil | LIV | £6.5m | £6.4m | -0.1m | 13.0% |\n| Manzambi | AVL | £6.3m | £6.2m | -0.1m | 8.3% |\n| King | FUL | £5.2m | £5.1m | -0.1m | 1.3% |\n| Dalot | MUN | £4.7m | £4.6m | -0.1m | 1.1% |\n| Okafor | LEE | £5.7m | £5.6m | -0.1m | 0.9% |\n| Lewis | MCI | £4.3m | £4.2m | -0.1m | 0.2% |\n\n_Total changes: 11 (Risers: 4, Fallers: 7)_\n",
-  "updated_at": "2026-12-19T00:06:24.549181+00:00"
+  "updated_at": "2026-12-19T00:07:01.109804+00:00"
 }
