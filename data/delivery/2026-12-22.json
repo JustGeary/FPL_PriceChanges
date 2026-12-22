@@ -21,9 +21,11 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW16\n📅 22-12-2026 (R:1) #FPL\n\n📈 Risers:\n• Verbruggen (BHA) £5.0m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 201,
+      "id": "2135165104744448259"
     }
   ],
   "report": "# FPL Price Changes — GW16 — 22-12-2026 (Risers: 1, Fallers: 4)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Verbruggen | BHA | £4.9m | £5.0m | +0.1m | 28.4% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Calafiori | ARS | £5.6m | £5.5m | -0.1m | 39.1% |\n| Tavernier | BOU | £6.9m | £6.8m | -0.1m | 36.0% |\n| Yalcouyé | BHA | £4.3m | £4.2m | -0.1m | 1.3% |\n| Kamara | AVL | £5.0m | £4.9m | -0.1m | 0.3% |\n\n_Total changes: 5 (Risers: 1, Fallers: 4)_\n",
-  "updated_at": "2026-12-22T00:06:43.662386+00:00"
+  "updated_at": "2026-12-22T00:06:45.186042+00:00"
 }
