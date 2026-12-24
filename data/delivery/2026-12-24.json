@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "status": "prepared",
+  "messages": [
+    {
+      "channel": "telegram",
+      "text": "<b>FPL Price Changes — GW16 — 24-12-2026 (Risers: 1, Fallers: 4)</b>\n\n📈 <b>Risers</b>\n• <b>Gomez</b> (BHA): +0.1m → £5.1m\n\n📉 <b>Fallers</b>\n• <b>Ayari</b> (BHA): -0.1m → £5.2m\n• <b>Davies</b> (TOT): -0.1m → £3.8m\n• <b>Wharton</b> (CRY): -0.1m → £5.2m\n• <b>Bidwell</b> (COV): -0.1m → £3.9m",
+      "status": "ready"
+    },
+    {
+      "channel": "x",
+      "group": "fallers",
+      "text": "📉 FPL Fallers #GW16\n📅 24-12-2026 (F:4) #FPL\n\n📉 Fallers:\n• Ayari (BHA) £5.2m\n• Davies (TOT) £3.8m\n• Wharton (CRY) £5.2m\n• Bidwell (COV) £3.9m",
+      "status": "ready"
+    },
+    {
+      "channel": "x",
+      "group": "risers",
+      "text": "📈 FPL Risers #GW16\n📅 24-12-2026 (R:1) #FPL\n\n📈 Risers:\n• Gomez (BHA) £5.1m",
+      "status": "ready"
+    }
+  ],
+  "report": "# FPL Price Changes — GW16 — 24-12-2026 (Risers: 1, Fallers: 4)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Gomez | BHA | £5.0m | £5.1m | +0.1m | 5.9% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Ayari | BHA | £5.3m | £5.2m | -0.1m | 1.5% |\n| Davies | TOT | £3.9m | £3.8m | -0.1m | 0.8% |\n| Wharton | CRY | £5.3m | £5.2m | -0.1m | 0.5% |\n| Bidwell | COV | £4.0m | £3.9m | -0.1m | 0.1% |\n\n_Total changes: 5 (Risers: 1, Fallers: 4)_\n",
+  "updated_at": "2026-12-24T00:06:18.569325+00:00"
+}
