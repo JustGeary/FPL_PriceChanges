@@ -13,9 +13,9 @@
       "channel": "x",
       "group": "fallers",
       "text": "📉 FPL Fallers #GW16\n📅 25-12-2026 (F:3) #FPL\n\n📉 Fallers:\n• Konsa (ARS) £4.5m\n• Tonali (TOT) £5.1m\n• Dowell (HUL) £4.2m",
-      "status": "ready"
+      "status": "sending"
     }
   ],
   "report": "# FPL Price Changes — GW16 — 25-12-2026 (Risers: 0, Fallers: 3)\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Konsa | ARS | £4.6m | £4.5m | -0.1m | 16.3% |\n| Tonali | TOT | £5.2m | £5.1m | -0.1m | 1.4% |\n| Dowell | HUL | £4.3m | £4.2m | -0.1m | 0.2% |\n\n_Total changes: 3 (Risers: 0, Fallers: 3)_\n",
-  "updated_at": "2026-12-25T00:06:21.132181+00:00"
+  "updated_at": "2026-12-25T00:06:22.483995+00:00"
 }
