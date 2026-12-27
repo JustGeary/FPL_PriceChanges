@@ -29,9 +29,11 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW17\n📅 27-12-2026 (R:6) #FPL\n\n📈 Risers:\n• Rogers (CHE) £8.1m\n• Gabriel (ARS) £8.4m\n• João Pedro (CHE) £7.6m\n• Manzambi (AVL) £6.3m\n• Hume (SUN) £4.2m\n• Maddison (TOT) £6.3m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 201,
+      "id": "2136976998975021521"
     }
   ],
   "report": "# FPL Price Changes — GW17 — 27-12-2026 (Risers: 6, Fallers: 12)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Rogers | CHE | £8.0m | £8.1m | +0.1m | 42.8% |\n| Gabriel | ARS | £8.3m | £8.4m | +0.1m | 31.2% |\n| João Pedro | CHE | £7.5m | £7.6m | +0.1m | 28.8% |\n| Manzambi | AVL | £6.2m | £6.3m | +0.1m | 9.7% |\n| Hume | SUN | £4.1m | £4.2m | +0.1m | 3.2% |\n| Maddison | TOT | £6.2m | £6.3m | +0.1m | 1.6% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Tavernier | BOU | £6.8m | £6.7m | -0.1m | 31.0% |\n| Evanilson | BOU | £6.7m | £6.6m | -0.1m | 25.3% |\n| Isak | LIV | £9.2m | £9.1m | -0.1m | 20.9% |\n| Van Hecke | TOT | £5.2m | £5.1m | -0.1m | 19.4% |\n| N.Williams | NFO | £4.8m | £4.7m | -0.1m | 4.1% |\n| Rudoni | COV | £5.1m | £5.0m | -0.1m | 3.5% |\n| Palmer | IPS | £3.9m | £3.8m | -0.1m | 2.8% |\n| Mateta | CRY | £6.4m | £6.3m | -0.1m | 2.2% |\n| Nketiah | CRY | £5.3m | £5.2m | -0.1m | 0.3% |\n| Bahoya | LEE | £4.8m | £4.7m | -0.1m | 0.0% |\n| Iroegbunam | HUL | £5.0m | £4.9m | -0.1m | 0.0% |\n| Koumas | LIV | £4.9m | £4.8m | -0.1m | 0.0% |\n\n_Total changes: 18 (Risers: 6, Fallers: 12)_\n",
-  "updated_at": "2026-12-27T00:06:32.764912+00:00"
+  "updated_at": "2026-12-27T00:06:34.469992+00:00"
 }
