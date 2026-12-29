@@ -5,7 +5,7 @@
     {
       "channel": "telegram",
       "text": "<b>FPL Price Changes — GW17 — 29-12-2026 (Risers: 2, Fallers: 7)</b>\n\n📈 <b>Risers</b>\n• <b>Kayode</b> (BRE): +0.1m → £4.6m\n• <b>Saliba</b> (ARS): +0.1m → £6.0m\n\n📉 <b>Fallers</b>\n• <b>Hughes</b> (CRY): -0.1m → £4.1m\n• <b>Gonzalo</b> (FUL): -0.1m → £5.5m\n• <b>Bijol</b> (LEE): -0.1m → £4.8m\n• <b>George</b> (EVE): -0.1m → £5.4m\n• <b>Alderete</b> (SUN): -0.1m → £4.7m\n• <b>Clarke</b> (IPS): -0.1m → £5.1m\n• <b>Rowe</b> (AVL): -0.1m → £3.9m",
-      "status": "ready"
+      "status": "sending"
     },
     {
       "channel": "x",
@@ -21,5 +21,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW17 — 29-12-2026 (Risers: 2, Fallers: 7)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Kayode | BRE | £4.5m | £4.6m | +0.1m | 7.9% |\n| Saliba | ARS | £5.9m | £6.0m | +0.1m | 1.8% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Hughes | CRY | £4.2m | £4.1m | -0.1m | 4.5% |\n| Gonzalo | FUL | £5.6m | £5.5m | -0.1m | 2.0% |\n| Bijol | LEE | £4.9m | £4.8m | -0.1m | 0.4% |\n| George | EVE | £5.5m | £5.4m | -0.1m | 0.3% |\n| Alderete | SUN | £4.8m | £4.7m | -0.1m | 0.1% |\n| Clarke | IPS | £5.2m | £5.1m | -0.1m | 0.1% |\n| Rowe | AVL | £4.0m | £3.9m | -0.1m | 0.1% |\n\n_Total changes: 9 (Risers: 2, Fallers: 7)_\n",
-  "updated_at": "2026-12-29T00:06:26.707417+00:00"
+  "updated_at": "2026-12-29T00:06:28.982036+00:00"
 }
