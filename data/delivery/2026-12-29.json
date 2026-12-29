@@ -21,9 +21,11 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW17\n📅 29-12-2026 (R:2) #FPL\n\n📈 Risers:\n• Kayode (BRE) £4.6m\n• Saliba (ARS) £6.0m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 201,
+      "id": "2137701784491835777"
     }
   ],
   "report": "# FPL Price Changes — GW17 — 29-12-2026 (Risers: 2, Fallers: 7)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Kayode | BRE | £4.5m | £4.6m | +0.1m | 7.9% |\n| Saliba | ARS | £5.9m | £6.0m | +0.1m | 1.8% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Hughes | CRY | £4.2m | £4.1m | -0.1m | 4.5% |\n| Gonzalo | FUL | £5.6m | £5.5m | -0.1m | 2.0% |\n| Bijol | LEE | £4.9m | £4.8m | -0.1m | 0.4% |\n| George | EVE | £5.5m | £5.4m | -0.1m | 0.3% |\n| Alderete | SUN | £4.8m | £4.7m | -0.1m | 0.1% |\n| Clarke | IPS | £5.2m | £5.1m | -0.1m | 0.1% |\n| Rowe | AVL | £4.0m | £3.9m | -0.1m | 0.1% |\n\n_Total changes: 9 (Risers: 2, Fallers: 7)_\n",
-  "updated_at": "2026-12-29T00:06:35.199140+00:00"
+  "updated_at": "2026-12-29T00:06:36.773824+00:00"
 }
