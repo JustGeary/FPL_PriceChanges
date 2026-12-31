@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "status": "prepared",
+  "messages": [
+    {
+      "channel": "telegram",
+      "text": "<b>FPL Price Changes — GW18 — 31-12-2026 (Risers: 4, Fallers: 8)</b>\n\n📈 <b>Risers</b>\n• <b>João Pedro</b> (CHE): +0.1m → £7.8m\n• <b>Barnes</b> (NEW): +0.1m → £6.8m\n• <b>Manzambi</b> (AVL): +0.1m → £6.4m\n• <b>Trafford</b> (LEE): +0.1m → £5.3m\n\n📉 <b>Fallers</b>\n• <b>Calafiori</b> (ARS): -0.1m → £5.4m\n• <b>Tavernier</b> (BOU): -0.1m → £6.6m\n• <b>O'Shea</b> (IPS): -0.1m → £3.8m\n• <b>Barcola</b> (LIV): -0.1m → £7.9m\n• <b>McBurnie</b> (HUL): -0.1m → £5.4m\n• <b>Kudus</b> (TOT): -0.1m → £6.3m\n• <b>Zirkzee</b> (MUN): -0.1m → £5.2m\n• <b>Palacios</b> (FUL): -0.1m → £5.1m",
+      "status": "ready"
+    },
+    {
+      "channel": "x",
+      "group": "fallers",
+      "text": "📉 FPL Fallers #GW18\n📅 31-12-2026 (F:8) #FPL\n\n📉 Fallers:\n• Calafiori (ARS) £5.4m\n• Tavernier (BOU) £6.6m\n• O'Shea (IPS) £3.8m\n• Barcola (LIV) £7.9m\n• McBurnie (HUL) £5.4m\n• Kudus (TOT) £6.3m\n• Zirkzee (MUN) £5.2m\n• Palacios (FUL) £5.1m",
+      "status": "ready"
+    },
+    {
+      "channel": "x",
+      "group": "risers",
+      "text": "📈 FPL Risers #GW18\n📅 31-12-2026 (R:4) #FPL\n\n📈 Risers:\n• João Pedro (CHE) £7.8m\n• Barnes (NEW) £6.8m\n• Manzambi (AVL) £6.4m\n• Trafford (LEE) £5.3m",
+      "status": "ready"
+    }
+  ],
+  "report": "# FPL Price Changes — GW18 — 31-12-2026 (Risers: 4, Fallers: 8)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| João Pedro | CHE | £7.7m | £7.8m | +0.1m | 36.9% |\n| Barnes | NEW | £6.7m | £6.8m | +0.1m | 29.6% |\n| Manzambi | AVL | £6.3m | £6.4m | +0.1m | 12.5% |\n| Trafford | LEE | £5.2m | £5.3m | +0.1m | 11.8% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Calafiori | ARS | £5.5m | £5.4m | -0.1m | 33.3% |\n| Tavernier | BOU | £6.7m | £6.6m | -0.1m | 26.3% |\n| O'Shea | IPS | £3.9m | £3.8m | -0.1m | 2.2% |\n| Barcola | LIV | £8.0m | £7.9m | -0.1m | 2.0% |\n| McBurnie | HUL | £5.5m | £5.4m | -0.1m | 1.7% |\n| Kudus | TOT | £6.4m | £6.3m | -0.1m | 1.0% |\n| Zirkzee | MUN | £5.3m | £5.2m | -0.1m | 0.4% |\n| Palacios | FUL | £5.2m | £5.1m | -0.1m | 0.1% |\n\n_Total changes: 12 (Risers: 4, Fallers: 8)_\n",
+  "updated_at": "2026-12-31T00:06:16.256843+00:00"
+}
