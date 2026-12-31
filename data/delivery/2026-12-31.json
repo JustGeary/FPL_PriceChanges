@@ -21,9 +21,11 @@
       "channel": "x",
       "group": "risers",
       "text": "📈 FPL Risers #GW18\n📅 31-12-2026 (R:4) #FPL\n\n📈 Risers:\n• João Pedro (CHE) £7.8m\n• Barnes (NEW) £6.8m\n• Manzambi (AVL) £6.4m\n• Trafford (LEE) £5.3m",
-      "status": "sending"
+      "status": "sent",
+      "http_status": 201,
+      "id": "2138426520062525759"
     }
   ],
   "report": "# FPL Price Changes — GW18 — 31-12-2026 (Risers: 4, Fallers: 8)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| João Pedro | CHE | £7.7m | £7.8m | +0.1m | 36.9% |\n| Barnes | NEW | £6.7m | £6.8m | +0.1m | 29.6% |\n| Manzambi | AVL | £6.3m | £6.4m | +0.1m | 12.5% |\n| Trafford | LEE | £5.2m | £5.3m | +0.1m | 11.8% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Calafiori | ARS | £5.5m | £5.4m | -0.1m | 33.3% |\n| Tavernier | BOU | £6.7m | £6.6m | -0.1m | 26.3% |\n| O'Shea | IPS | £3.9m | £3.8m | -0.1m | 2.2% |\n| Barcola | LIV | £8.0m | £7.9m | -0.1m | 2.0% |\n| McBurnie | HUL | £5.5m | £5.4m | -0.1m | 1.7% |\n| Kudus | TOT | £6.4m | £6.3m | -0.1m | 1.0% |\n| Zirkzee | MUN | £5.3m | £5.2m | -0.1m | 0.4% |\n| Palacios | FUL | £5.2m | £5.1m | -0.1m | 0.1% |\n\n_Total changes: 12 (Risers: 4, Fallers: 8)_\n",
-  "updated_at": "2026-12-31T00:06:25.390177+00:00"
+  "updated_at": "2026-12-31T00:06:27.214123+00:00"
 }
