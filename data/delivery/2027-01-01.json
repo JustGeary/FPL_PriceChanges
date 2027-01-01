@@ -5,7 +5,7 @@
     {
       "channel": "telegram",
       "text": "<b>FPL Price Changes — GW18 — 01-01-2027 (Risers: 6, Fallers: 12)</b>\n\n📈 <b>Risers</b>\n• <b>Rogers</b> (CHE): +0.1m → £8.2m\n• <b>Wirtz</b> (LIV): +0.1m → £8.1m\n• <b>Muharemović</b> (LEE): +0.1m → £5.6m\n• <b>Bogle</b> (LEE): +0.1m → £5.0m\n• <b>Jacquet</b> (LIV): +0.1m → £5.4m\n• <b>Elvedi</b> (LEE): +0.1m → £4.6m\n\n📉 <b>Fallers</b>\n• <b>Isak</b> (LIV): -0.1m → £9.0m\n• <b>Konsa</b> (ARS): -0.1m → £4.4m\n• <b>Virgil</b> (LIV): -0.1m → £6.3m\n• <b>Davis</b> (IPS): -0.1m → £3.8m\n• <b>Cunha</b> (MUN): -0.1m → £7.6m\n• <b>Dasilva</b> (COV): -0.1m → £3.9m\n• <b>Iwobi</b> (FUL): -0.1m → £5.3m\n• <b>Dedić</b> (NEW): -0.1m → £4.2m\n• <b>Zetterer</b> (LEE): -0.1m → £3.9m\n• <b>Sessegnon</b> (FUL): -0.1m → £4.2m\n• <b>Ahanor</b> (CRY): -0.1m → £4.4m\n• <b>Kulusevski</b> (TOT): -0.1m → £6.4m",
-      "status": "ready"
+      "status": "sending"
     },
     {
       "channel": "x",
@@ -27,5 +27,5 @@
     }
   ],
   "report": "# FPL Price Changes — GW18 — 01-01-2027 (Risers: 6, Fallers: 12)\n\n## Risers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Rogers | CHE | £8.1m | £8.2m | +0.1m | 44.7% |\n| Wirtz | LIV | £8.0m | £8.1m | +0.1m | 37.6% |\n| Muharemović | LEE | £5.5m | £5.6m | +0.1m | 17.6% |\n| Bogle | LEE | £4.9m | £5.0m | +0.1m | 13.2% |\n| Jacquet | LIV | £5.3m | £5.4m | +0.1m | 11.2% |\n| Elvedi | LEE | £4.5m | £4.6m | +0.1m | 2.0% |\n\n## Fallers\n| Player | Team | Old | New | Δ | Own% |\n|---|:---:|---:|---:|---:|---:|\n| Isak | LIV | £9.1m | £9.0m | -0.1m | 17.7% |\n| Konsa | ARS | £4.5m | £4.4m | -0.1m | 13.9% |\n| Virgil | LIV | £6.4m | £6.3m | -0.1m | 10.4% |\n| Davis | IPS | £3.9m | £3.8m | -0.1m | 4.6% |\n| Cunha | MUN | £7.7m | £7.6m | -0.1m | 4.3% |\n| Dasilva | COV | £4.0m | £3.9m | -0.1m | 1.0% |\n| Iwobi | FUL | £5.4m | £5.3m | -0.1m | 0.8% |\n| Dedić | NEW | £4.3m | £4.2m | -0.1m | 0.7% |\n| Zetterer | LEE | £4.0m | £3.9m | -0.1m | 0.6% |\n| Sessegnon | FUL | £4.3m | £4.2m | -0.1m | 0.2% |\n| Ahanor | CRY | £4.5m | £4.4m | -0.1m | 0.0% |\n| Kulusevski | TOT | £6.5m | £6.4m | -0.1m | 0.0% |\n\n_Total changes: 18 (Risers: 6, Fallers: 12)_\n",
-  "updated_at": "2027-01-01T00:06:14.312077+00:00"
+  "updated_at": "2027-01-01T00:06:15.839886+00:00"
 }
